@@ -1,1 +1,1 @@
-Welcome to the PracticePlatformer wiki!
+Welcome!
